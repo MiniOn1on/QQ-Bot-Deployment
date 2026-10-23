@@ -1,0 +1,26 @@
+# Secrets and environment files
+.env
+.env.*
+*.secret
+secrets/
+*token*
+*apikey*
+*api_key*
+*password*
+
+# Runtime state / private configuration
+data/
+qq/
+plugins/
+runtime/
+logs/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Editors and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
