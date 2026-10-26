@@ -262,7 +262,7 @@ ws://astrbot:6199/ws
 ```
 
 如图：
-![img/ws_client.png](https://cdn.jsdelivr.net/gh/On10N801/QQ-Bot-Deployment@main/img/bot_create.png
+![img/bot_create](https://cdn.jsdelivr.net/gh/On10N801/QQ-Bot-Deployment@main/img/bot_create.png
 )
 
 
@@ -295,7 +295,7 @@ sudo docker logs astrbot 2>&1 | grep -iE 'username|user name|账号|用户名|ad
 之后将账号密码输入WebUI登陆界面即可，最好重设一次密码。
 
 在AstrBot WebUI页面选择机器人，创建机器人，然后按图片设置
-![img/bot_create.png](https://cdn.jsdelivr.net/gh/On10N801/QQ-Bot-Deployment@main/img/ws_client.png
+![img/ws_client](https://cdn.jsdelivr.net/gh/On10N801/QQ-Bot-Deployment@main/img/ws_client.png
 )
 
 
