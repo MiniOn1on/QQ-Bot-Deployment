@@ -262,7 +262,8 @@ ws://astrbot:6199/ws
 ```
 
 如图：
-![](img/ws_client.png)
+![img/bot_create](https://cdn.jsdelivr.net/gh/On10N801/QQ-Bot-Deployment@main/img/bot_create.png
+)
 
 
 这里的 `astrbot` 是 Docker 网络 `qqbot-net` 中 AstrBot 容器的网络别名；`6199` 是 AstrBot 的反向 WebSocket 端口。URL 末尾的 `/ws` 不可省略。
@@ -294,7 +295,8 @@ sudo docker logs astrbot 2>&1 | grep -iE 'username|user name|账号|用户名|ad
 之后将账号密码输入WebUI登陆界面即可，最好重设一次密码。
 
 在AstrBot WebUI页面选择机器人，创建机器人，然后按图片设置
-![](img/bot_create.png)
+![img/ws_client](https://cdn.jsdelivr.net/gh/On10N801/QQ-Bot-Deployment@main/img/ws_client.png
+)
 
 
 ## 9. 配置大模型
