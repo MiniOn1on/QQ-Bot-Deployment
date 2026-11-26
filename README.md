@@ -1,5 +1,8 @@
 # 阿里云 ECS 部署 AstrBot + NapCatQQ ``（保姆级教程）``
 
+# ※※※十分抱歉：由于腾讯官方出手，NapCat官方已经跑路，故本教程中的NapCat部分全部失效，因此将不能部署在QQ上QAQ，但单AstrBot仍然可以使用※※※
+
+
 本文整理的是一套使用 **Docker 命令逐个创建容器** 的部署流程。本教程对应的现有环境是通过 Docker 命令管理和部署 AstrBot 和 NapCat 容器。
 
 **重要说明**：本文环境：云端ECS设备，Docker，Linux，云端大模型API，本教程并未采用Docker compose而是逐个Docker命令。
